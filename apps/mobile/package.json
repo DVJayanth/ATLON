@@ -1,0 +1,11 @@
+{
+  "name": "atl-mobile",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "echo 'Mobile app scaffolding pending'",
+    "lint": "echo 'No lint configured yet'",
+    "typecheck": "echo 'No typecheck configured yet'",
+    "test": "echo 'No tests configured yet'"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ATLON Ball-by-Ball Event",
+  "type": "object",
+  "required": ["schemaVersion", "id", "idempotencyKey", "matchId", "timestamp"],
+  "properties": {
+    "schemaVersion": { "type": "string", "example": "1.0" },
+    "id": { "type": "string", "description": "Unique event id" },
+    "idempotencyKey": { "type": "string", "description": "Stable key for dedupe" },
+    "matchId": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "innings": { "type": "integer" },
+    "over": { "type": "integer" },
+    "ball": { "type": "integer" },
+    "batter": { "type": "string" },
+    "bowler": { "type": "string" },
+    "runs": { "type": "integer" },
+    "extras": {
+      "type": "object",
+      "properties": {
+        "byes": { "type": "integer" },
+        "legByes": { "type": "integer" },
+        "wides": { "type": "integer" },
+        "noBalls": { "type": "integer" }
+      }
+    },
+    "wicket": {
+      "type": "object",
+      "properties": {
+        "kind": { "type": "string" },
+        "playerOut": { "type": "string" }
+      }
+    }
+  }
+}

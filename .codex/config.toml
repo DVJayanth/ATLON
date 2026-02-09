@@ -1,0 +1,6 @@
+[project]
+name = "ATLON"
+
+[policies]
+docs_first = true
+adr_required_for_decisions = true

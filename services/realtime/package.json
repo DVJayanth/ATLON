@@ -1,0 +1,24 @@
+{
+  "name": "atl-realtime",
+  "private": true,
+  "version": "0.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "lint": "eslint \"src/**/*.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12",
+    "@types/ws": "^8.5.12"
+  },
+  "dependencies": {
+    "@atlon/engine": "workspace:*",
+    "@atlon/utils": "workspace:*",
+    "ws": "^8.18.0"
+  }
+}
